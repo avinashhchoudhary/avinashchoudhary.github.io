@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://avinashhchoudhary.github.io/avinashchoudhary.github.io/sitemap.xml
